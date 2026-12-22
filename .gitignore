@@ -1,0 +1,21 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Logs
+logs/
+*.log
+
+# Test reports
+allure-results/
+allure-report/
+
+# Screenshots
+screenshots/
+
+# OS files
+.DS_Store
+Thumbs.db
